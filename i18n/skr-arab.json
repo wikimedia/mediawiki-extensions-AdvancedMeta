@@ -1,13 +1,26 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"advancedmeta-desc": "ہر صفحے کیتے میٹا ترتیباں (robots، کلیدی لفظ، وضاحت) تے عنوان تبدیلی دی اجازت ݙیندی ہے",
+	"advancedmeta-metasettings": "میٹا ترتیباں",
+	"advancedmeta-titlealias": "عنوان ٻیا ناں:",
+	"advancedmeta-navigation-contentaction-label": "ڳول انجن بہتری",
 	"advancedmeta-dialog-btn-label-save": "بچاؤ",
 	"advancedmeta-dialog-btn-label-cancel": "منسوخ",
 	"advancedmeta-dialog-btn-label-delete": "مٹاؤ",
 	"advancedmeta-dialog-input-label-description": "تفصیل",
 	"advancedmeta-dialog-input-label-follow": "فالو",
-	"advancedmeta-dialog-input-label-index": "فہرست"
+	"advancedmeta-dialog-input-label-index": "فہرست",
+	"advancedmeta-dialog-input-label-keywords": "کلیدی لفظ",
+	"advancedmeta-dialog-input-help-keywords": "کلیدی لفظاں دی کاما نال وکھری لسٹ۔ مثال دے طور تے: keyword1, keyword2, keyword3",
+	"apihelp-advancedmeta-tasks-summary": "AdvancedMeta کیتے مٹاوݨ تے سودھݨ جہیاں کارروائیاں ݙیندی ہے",
+	"apihelp-advancedmeta-tasks-param-task": "کم جیڑھا چلایا ونڄݨا چاہیدے",
+	"apihelp-advancedmeta-tasks-param-taskdata": "کم کیتے اختیاری ڈیٹا آلا JSON سٹرنگ کوڈ تھیا آبجیکٹ",
+	"apihelp-advancedmeta-tasks-param-format": "آؤٹ پٹ دا فارمیٹ (صرف JSON یا فارمیٹ تھیا JSON)",
+	"action-advancedmeta-edit": "صفحہ یا ناں تھاں میٹا عنصر سودھو",
+	"right-advancedmeta-edit": "صفحے یا ناں اسپیس دے میٹا عنصراں دی ترمیم کرو"
 }
